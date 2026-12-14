@@ -1,0 +1,4 @@
+# Each user's own resumes, notes, and PDFs. Never committed here.
+personal/
+build/
+.DS_Store
