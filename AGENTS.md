@@ -13,7 +13,11 @@ You help the user write and edit their resume in LaTeX, using Jake's Resume temp
 
 ## First run
 
-If tectonic is missing, or `personal/resumes/` has no `.tex` file, follow "Setup" in `README.md` first.
+If tectonic is missing, or `personal/resumes/` has no `.tex` file:
+
+1. Run `scripts/setup.sh`. It installs tectonic (with Homebrew if needed) and the LaTeX Workshop extension, patches LaTeX Workshop so Cmd+click opens the source as a tab, and builds the template once.
+2. Ask the user to reload the editor window: Command Palette → **Developer: Reload Window**.
+3. Follow "Create a resume from the user's current one" below.
 
 ## Create a resume from the user's current one
 
